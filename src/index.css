@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif-accent: "Cormorant Garamond", ui-serif, Georgia, serif;
+
+  --color-obsidian: #09070D;
+  --color-obsidian-surface: #110C18;
+  --color-dark-violet: #24112F;
+  --color-hot-pink: #FF4FA3;
+  --color-blush-pink: #FFB6D9;
+  --color-electric-purple: #9B5CFF;
+}
+
+@layer base {
+  html {
+    background-color: #09070D;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #09070D;
+    color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-serif-accent {
+  font-family: var(--font-serif-accent);
+  font-style: italic;
+}
+
+/* Metallic 3D Pink AM Monogram Effect */
+.am-metallic-3d {
+  background: linear-gradient(
+    145deg,
+    #FFFFFF 0%,
+    #FFB6D9 26%,
+    #FF4FA3 52%,
+    #9B5CFF 78%,
+    #FFB6D9 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 8px 24px rgba(255, 79, 163, 0.35))
+    drop-shadow(0 2px 0px rgba(36, 17, 47, 0.9));
+}
+
+/* Subtle glass panel */
+.am-glass {
+  background: linear-gradient(180deg, rgba(25, 16, 36, 0.72) 0%, rgba(14, 10, 20, 0.86) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 182, 217, 0.12);
+}
+
+.am-glass-hover {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.am-glass-hover:hover {
+  border-color: rgba(255, 79, 163, 0.4);
+  box-shadow: 0 20px 48px -18px rgba(255, 79, 163, 0.22);
+}
+
+/* Custom desktop cursor ring */
+@media (pointer: fine) {
+  .has-custom-cursor {
+    cursor: none;
+  }
+  .has-custom-cursor a,
+  .has-custom-cursor button,
+  .has-custom-cursor input,
+  .has-custom-cursor select,
+  .has-custom-cursor textarea {
+    cursor: none;
+  }
+}
+
+/* Marquee ribbon */
+@keyframes am-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-am-marquee {
+  animation: am-marquee 34s linear infinite;
+}
+
+/* Subtle idle animations for the digital avatar */
+@keyframes am-breathe {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) scale(1.012);
+  }
+}
+
+@keyframes am-float-hud {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes am-streak {
+  0% {
+    transform: translate3d(-120%, 0, 0) skewX(-24deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  80% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(220%, 0, 0) skewX(-24deg);
+    opacity: 0;
+  }
+}
+
+.animate-am-breathe {
+  animation: am-breathe 5.5s ease-in-out infinite;
+}
+
+.animate-am-hud {
+  animation: am-float-hud 4.8s ease-in-out infinite;
+}
+
+.animate-am-streak {
+  animation: am-streak 1.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-am-marquee,
+  .animate-am-breathe,
+  .animate-am-hud,
+  .animate-am-streak {
+    animation: none !important;
+  }
+}
