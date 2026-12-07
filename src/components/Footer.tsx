@@ -16,7 +16,7 @@ export function Footer() {
               </span>
             </div>
             <p className="mt-2 text-xs font-medium tracking-[0.18em] text-[#FFB6D9]">
-              AM STUDIO · NEW JERSEY, USA
+              AM STUDIO · USA
             </p>
             <p className="mt-4 font-display text-sm font-medium tracking-wide text-white/80">
               Designed with imagination. Created with passion.
@@ -38,7 +38,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/45 sm:flex-row sm:items-center">
           <p>&copy; {new Date().getFullYear()} Annabella Miles · AM Studio. All rights reserved.</p>
-          <p>Digital Art · CG Design · Creative Branding · Web Design</p>
+          <p>Digital Art · CG Design · Creative Branding · Web Developer · Web Design</p>
         </div>
       </div>
     </footer>
