@@ -44,7 +44,7 @@ export function HeroSection() {
                 <span aria-hidden="true" className="text-[#FF4FA3]">✦</span>
                 <span>Available for creative projects</span>
                 <span aria-hidden="true" className="text-white/30">·</span>
-                <span className="text-white/70">New Jersey, USA</span>
+                <span className="text-white/70"> USA</span>
               </div>
 
               {/* 3D Metallic Monogram Lockup + Name */}
@@ -73,12 +73,12 @@ export function HeroSection() {
 
               {/* Professional Discipline Line */}
               <p className="mt-6 text-sm font-medium tracking-wide text-[#FF4FA3] sm:text-base">
-                Digital Artist · CG Designer · Creative Brand Designer · Web Designer
+                Digital Artist · CG Designer · Creative Brand Designer · Web Developer ·  Web Designer
               </p>
 
               {/* Supporting Text */}
               <p className="mt-5 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
-                I&apos;m Anna — a digital artist and creative designer crafting distinctive visual
+                I&apos;m Anna a digital artist and creative designer crafting distinctive visual
                 identities, immersive gaming graphics, and extraordinary digital experiences.
               </p>
             </div>
@@ -204,7 +204,7 @@ export function HeroSection() {
           <div className="bg-[#09070D] px-6 py-5">
             <p className="text-xs text-white/55">Studio Location</p>
             <p className="mt-1 font-display text-base font-semibold text-white">
-              New Jersey, USA
+              USA
             </p>
           </div>
         </div>
