@@ -7,6 +7,7 @@ export type PortfolioCategory =
   | 'Emotes'
   | 'VTuber Art'
   | 'Digital Illustrations'
+  | 'Web Development'
   | 'Web Design';
 
 export const PORTFOLIO_CATEGORIES: PortfolioCategory[] = [
@@ -18,6 +19,7 @@ export const PORTFOLIO_CATEGORIES: PortfolioCategory[] = [
   'Emotes',
   'VTuber Art',
   'Digital Illustrations',
+  'Web Development',
   'Web Design',
 ];
 
