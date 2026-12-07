@@ -50,14 +50,14 @@ export function AboutSection() {
 
           <div className="space-y-5 text-base leading-relaxed text-white/75 lg:col-span-7 sm:text-lg">
             <p>
-              Hey, I&apos;m Annabella Miles — a passionate digital artist and creative designer
-              based in New Jersey, USA, who transforms imagination into powerful visual
+              Hey, I&apos;m Annabella Miles a passionate digital artist and creative designer
+              based in States, who transforms imagination into powerful visual
               experiences. What started as a creative passion gradually became my professional
               journey.
             </p>
             <p>
               For over four years, I&apos;ve been exploring the digital creative industry,
-              developing unique visual concepts and transforming ideas into custom designs — from
+              developing unique visual concepts and transforming ideas into custom designs from
               original gaming identities and streaming visuals to digital illustrations and modern
               web experiences.
             </p>
